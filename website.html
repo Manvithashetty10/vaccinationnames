@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vaccination Details</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="box">
+        <h1>💉 Vaccination Details</h1>
+
+        <p>Enter vaccine name:</p>
+        <input type="text" id="vaccineInput" placeholder="Eg: Polio">
+
+        <div class="btns">
+            <button onclick="addVaccine()">Add</button>
+            <button onclick="removeVaccine()">Remove</button>
+        </div>
+
+        <p id="output"></p>
+
+        <h3>Available Vaccines:</h3>
+        <ul id="vaccineList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
